@@ -7,7 +7,6 @@ import {
   TextField,
 } from '@mui/material';
 import React, { useEffect, useState } from 'react';
-
 import type { Book } from './types';
 
 interface Props {
